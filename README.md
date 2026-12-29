@@ -51,8 +51,8 @@ The dashboard provides employee-wise insights into working hours and customer ac
 ```text
 MIS-Excel-Dashboard/
 │
-├── MIS_Dashboard.xlsm
-├── Dashboard_Screenshot.png
+├── Dashboard_Screenshot.pdf
+├──MIS_DASHBOARD.xlsm
 └── README.md
 ```
 
